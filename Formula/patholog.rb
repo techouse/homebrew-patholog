@@ -1,8 +1,8 @@
 class Patholog < Formula
   desc "Diagnose, explain, clean, and safely repair PATH behavior"
   homepage "https://techouse.github.io/patholog/"
-  url "https://github.com/techouse/patholog/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "e9ae16bf12c711f256aa69783db4e9e61bc60d9303e48de5980bb74e34a09cb3"
+  url "https://github.com/techouse/patholog/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "37cff6a688263c5e40160d8a305eaf1287fd1b4c3d91bef50737a7f45be9b222"
   license "BSD-3-Clause"
   head "https://github.com/techouse/patholog.git", branch: "main"
 
